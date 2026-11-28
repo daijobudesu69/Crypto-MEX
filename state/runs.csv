@@ -2166,3 +2166,4 @@ run_at_utc,status,data_source,bars_available,last_bar_utc,bars_processed,events_
 2026-11-28T20:06:54.481992+00:00,ok,hyperliquid,1001,2026-11-28T16:00:00+00:00,10,1,True,DOGE:short,20261127T1200-S,0.672,sent,ok,mex-fwd-2.3.0,46173902499,d670269c,
 2026-11-28T21:07:38.073237+00:00,ok,hyperliquid,1001,2026-11-28T16:00:00+00:00,0,0,True,DOGE:short,20261127T1200-S,0.672,nothing_to_send,ok,mex-fwd-2.3.0,46173902499,ff6e1c96,
 2026-11-28T22:08:18.235326+00:00,ok,hyperliquid,1001,2026-11-28T16:00:00+00:00,0,0,True,DOGE:short,20261127T1200-S,0.672,nothing_to_send,ok,mex-fwd-2.3.0,46173902499,e635e5b7,
+2026-11-28T23:08:54.451419+00:00,ok,hyperliquid,1001,2026-11-28T16:00:00+00:00,0,0,True,DOGE:short,20261127T1200-S,0.672,nothing_to_send,ok,mex-fwd-2.3.0,46173902499,f9637ba1,
