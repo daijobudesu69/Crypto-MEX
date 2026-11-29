@@ -1,7 +1,7 @@
 {
   "started_at": "2026-08-30T13:51:04.435264+00:00",
   "engine_version": "mex-fwd-2.3.0",
-  "updated_at": "2026-11-29T16:02:04.271814+00:00",
+  "updated_at": "2026-11-29T20:04:27.232206+00:00",
   "sent_ids": [
     "SIGNAL:ETHUSDT:20260903T1200-L",
     "ENTRY:ETHUSDT:20260903T1200-L",
@@ -101,37 +101,37 @@
   "schema": 2,
   "symbols": {
     "ETHUSDT": {
-      "last_bar": "2026-11-29T12:00:00+00:00",
+      "last_bar": "2026-11-29T16:00:00+00:00",
       "position": null,
       "pending": null
     },
     "DOGEUSDT": {
-      "last_bar": "2026-11-29T12:00:00+00:00",
+      "last_bar": "2026-11-29T16:00:00+00:00",
       "position": null,
       "pending": null
     },
     "XRPUSDT": {
-      "last_bar": "2026-11-29T12:00:00+00:00",
+      "last_bar": "2026-11-29T16:00:00+00:00",
       "position": null,
       "pending": null
     },
     "SOLUSDT": {
-      "last_bar": "2026-11-29T12:00:00+00:00",
+      "last_bar": "2026-11-29T16:00:00+00:00",
       "position": null,
       "pending": null
     },
     "HYPEUSDT": {
-      "last_bar": "2026-11-29T12:00:00+00:00",
+      "last_bar": "2026-11-29T16:00:00+00:00",
       "position": null,
       "pending": null
     },
     "TAOUSDT": {
-      "last_bar": "2026-11-29T12:00:00+00:00",
+      "last_bar": "2026-11-29T16:00:00+00:00",
       "position": null,
       "pending": null
     },
     "MNTUSDT": {
-      "last_bar": "2026-11-29T12:00:00+00:00",
+      "last_bar": "2026-11-29T16:00:00+00:00",
       "position": {
         "side": -1,
         "signal_id": "20261128T1600-S",
@@ -146,7 +146,7 @@
         "lo_water": 0.37209,
         "mae_pct": -0.3703325330745244,
         "mfe_pct": 4.967563978137612,
-        "bars_held": 4,
+        "bars_held": 5,
         "max_trail": 0.3852086078156941,
         "notified": true,
         "ref_price": 0.39157,
@@ -174,7 +174,7 @@
       "pending": null
     },
     "SUIUSDT": {
-      "last_bar": "2026-11-29T12:00:00+00:00",
+      "last_bar": "2026-11-29T16:00:00+00:00",
       "position": null,
       "pending": null
     },
@@ -189,7 +189,7 @@
       "pending": null
     },
     "ENAUSDT": {
-      "last_bar": "2026-11-29T12:00:00+00:00",
+      "last_bar": "2026-11-29T16:00:00+00:00",
       "position": null,
       "pending": null
     },
@@ -204,7 +204,7 @@
       "pending": null
     },
     "XLMUSDT": {
-      "last_bar": "2026-11-29T12:00:00+00:00",
+      "last_bar": "2026-11-29T16:00:00+00:00",
       "position": null,
       "pending": null
     }
