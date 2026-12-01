@@ -2238,3 +2238,4 @@ run_at_utc,status,data_source,bars_available,last_bar_utc,bars_processed,events_
 2026-12-01T17:10:21.940481+00:00,ok,hyperliquid,1001,2026-12-01T12:00:00+00:00,0,0,True,ENA:short,20261201T0800-S,-0.036,nothing_to_send,ok,mex-fwd-2.3.0,46689729142,6b3f5881,
 2026-12-01T18:11:07.399749+00:00,ok,hyperliquid,1001,2026-12-01T12:00:00+00:00,0,0,True,ENA:short,20261201T0800-S,-0.036,nothing_to_send,ok,mex-fwd-2.3.0,46689729142,fbeaf4c8,
 2026-12-01T19:11:55.660600+00:00,ok,hyperliquid,1001,2026-12-01T12:00:00+00:00,0,0,True,ENA:short,20261201T0800-S,-0.036,nothing_to_send,ok,mex-fwd-2.3.0,46689729142,1f5d588e,
+2026-12-01T20:02:32.594907+00:00,ok,hyperliquid,1001,2026-12-01T16:00:00+00:00,10,3,True,ETH:short|HYPE:long|ENA:short,"20261201T1200-S,20261201T1200-L,20261201T0800-S",0.055,sent,ok,mex-fwd-2.3.0,46689729142,1bf665aa,
