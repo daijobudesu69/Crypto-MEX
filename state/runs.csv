@@ -2228,3 +2228,4 @@ run_at_utc,status,data_source,bars_available,last_bar_utc,bars_processed,events_
 2026-12-01T07:02:19.881292+00:00,ok,hyperliquid,1001,2026-12-01T00:00:00+00:00,0,0,True,MNT:long,20261130T0800-L,-0.067,nothing_to_send,ok,mex-fwd-2.3.0,46583524627,baeb3548,
 2026-12-01T08:02:52.663438+00:00,ok,hyperliquid,1001,2026-12-01T04:00:00+00:00,10,1,True,DOGE:long|MNT:long,"20261201T0000-L,20261130T0800-L",-0.85,sent,ok,mex-fwd-2.3.0,46583524627,0ab4752c,
 2026-12-01T09:03:26.472619+00:00,ok,hyperliquid,1001,2026-12-01T04:00:00+00:00,0,0,True,DOGE:long|MNT:long,"20261201T0000-L,20261130T0800-L",-0.85,nothing_to_send,ok,mex-fwd-2.3.0,46583524627,ed0c286d,
+2026-12-01T10:04:00.472372+00:00,ok,hyperliquid,1001,2026-12-01T04:00:00+00:00,0,0,True,DOGE:long|MNT:long,"20261201T0000-L,20261130T0800-L",-0.85,nothing_to_send,ok,mex-fwd-2.3.0,46583524627,1a4fe8ec,
