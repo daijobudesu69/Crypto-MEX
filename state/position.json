@@ -1,7 +1,7 @@
 {
   "started_at": "2026-08-30T13:51:04.435264+00:00",
   "engine_version": "mex-fwd-2.3.0",
-  "updated_at": "2026-12-01T04:00:10.051578+00:00",
+  "updated_at": "2026-12-01T08:02:58.201194+00:00",
   "sent_ids": [
     "SIGNAL:ETHUSDT:20260903T1200-L",
     "ENTRY:ETHUSDT:20260903T1200-L",
@@ -101,31 +101,39 @@
     "SIGNAL:MNTUSDT:20261130T0800-L",
     "EXIT:HYPEUSDT:20261130T0000-L",
     "ENTRY:MNTUSDT:20261130T0800-L",
-    "SIGNAL:DOGEUSDT:20261201T0000-L"
+    "SIGNAL:DOGEUSDT:20261201T0000-L",
+    "ENTRY:DOGEUSDT:20261201T0000-L"
   ],
   "outbox": [],
   "last_heartbeat_date": "2026-12-01",
   "schema": 2,
   "symbols": {
     "ETHUSDT": {
-      "last_bar": "2026-12-01T00:00:00+00:00",
+      "last_bar": "2026-12-01T04:00:00+00:00",
       "position": null,
       "pending": null
     },
     "DOGEUSDT": {
-      "last_bar": "2026-12-01T00:00:00+00:00",
-      "position": null,
-      "pending": {
+      "last_bar": "2026-12-01T04:00:00+00:00",
+      "position": {
         "side": 1,
         "signal_id": "20261201T0000-L",
         "signal_bar": "2026-12-01T00:00:00+00:00",
+        "entry_bar": "2026-12-01T04:00:00+00:00",
+        "entry_price": 0.060369,
+        "r_usdt": 0.0019087833284048995,
+        "callback_pct": 3.1618601076792716,
+        "stop_initial": 0.0584602166715951,
+        "trail": 0.05854252909050357,
+        "hi_water": 0.060454,
+        "lo_water": 0.059113,
+        "mae_pct": -2.08053802448277,
+        "mfe_pct": 0.1408007421027424,
+        "bars_held": 0,
+        "max_trail": 0.05854252909050357,
+        "notified": true,
         "ref_price": 0.060411,
-        "r_est": 0.0019008820459745068,
-        "callback_pct_est": 3.1465826521237963,
-        "zone_low": 0.059460558977012745,
-        "zone_high": 0.061361441022987254,
-        "stop_est": 0.05851011795402549,
-        "expires_at": "2026-12-01T08:00:00+00:00",
+        "atr_at_entry": 0.0012725222189365996,
         "sig_ctx": {
           "open": 0.059303,
           "high": 0.060782,
@@ -144,32 +152,32 @@
           "prior_rsi_peak": 64.807199,
           "breakout_margin_pct": 1.826,
           "atr_pct_of_price": 2.0977
-        },
-        "notified": true
-      }
+        }
+      },
+      "pending": null
     },
     "XRPUSDT": {
-      "last_bar": "2026-12-01T00:00:00+00:00",
+      "last_bar": "2026-12-01T04:00:00+00:00",
       "position": null,
       "pending": null
     },
     "SOLUSDT": {
-      "last_bar": "2026-12-01T00:00:00+00:00",
+      "last_bar": "2026-12-01T04:00:00+00:00",
       "position": null,
       "pending": null
     },
     "HYPEUSDT": {
-      "last_bar": "2026-12-01T00:00:00+00:00",
+      "last_bar": "2026-12-01T04:00:00+00:00",
       "position": null,
       "pending": null
     },
     "TAOUSDT": {
-      "last_bar": "2026-12-01T00:00:00+00:00",
+      "last_bar": "2026-12-01T04:00:00+00:00",
       "position": null,
       "pending": null
     },
     "MNTUSDT": {
-      "last_bar": "2026-12-01T00:00:00+00:00",
+      "last_bar": "2026-12-01T04:00:00+00:00",
       "position": {
         "side": 1,
         "signal_id": "20261130T0800-L",
@@ -184,7 +192,7 @@
         "lo_water": 0.39206,
         "mae_pct": -2.1880573768432665,
         "mfe_pct": 0.4848393498630976,
-        "bars_held": 3,
+        "bars_held": 4,
         "max_trail": 0.3876303221108174,
         "notified": true,
         "ref_price": 0.3979,
@@ -212,7 +220,7 @@
       "pending": null
     },
     "SUIUSDT": {
-      "last_bar": "2026-12-01T00:00:00+00:00",
+      "last_bar": "2026-12-01T04:00:00+00:00",
       "position": null,
       "pending": null
     },
@@ -227,7 +235,7 @@
       "pending": null
     },
     "ENAUSDT": {
-      "last_bar": "2026-12-01T00:00:00+00:00",
+      "last_bar": "2026-12-01T04:00:00+00:00",
       "position": null,
       "pending": null
     },
@@ -242,7 +250,7 @@
       "pending": null
     },
     "XLMUSDT": {
-      "last_bar": "2026-12-01T00:00:00+00:00",
+      "last_bar": "2026-12-01T04:00:00+00:00",
       "position": null,
       "pending": null
     }
