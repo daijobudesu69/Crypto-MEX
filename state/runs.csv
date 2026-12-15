@@ -2570,3 +2570,4 @@ run_at_utc,status,data_source,bars_available,last_bar_utc,bars_processed,events_
 2026-12-15T00:00:42.975191+00:00,ok,hyperliquid,1001,2026-12-14T20:00:00+00:00,10,0,True,HYPE:short|MNT:short,"20261214T1200-S,20261213T0000-S",2.073,nothing_to_send,ok,mex-fwd-2.3.0,49414594786,af39cbb9,
 2026-12-15T00:00:51.329140+00:00,heartbeat,hyperliquid,,2026-12-14T20:00:00+00:00,,,True,HYPE:short|MNT:short,"20261214T1200-S,20261213T0000-S",2.08,sent,ok,mex-fwd-2.3.0,49414594786,af39cbb9,
 2026-12-15T01:01:22.894366+00:00,ok,hyperliquid,1001,2026-12-14T20:00:00+00:00,0,0,True,HYPE:short|MNT:short,"20261214T1200-S,20261213T0000-S",2.073,nothing_to_send,ok,mex-fwd-2.3.0,49414594786,2cc5daf6,
+2026-12-15T02:01:59.237430+00:00,ok,hyperliquid,1001,2026-12-14T20:00:00+00:00,0,0,True,HYPE:short|MNT:short,"20261214T1200-S,20261213T0000-S",2.073,nothing_to_send,ok,mex-fwd-2.3.0,49414594786,cf6a1172,
