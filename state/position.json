@@ -1,7 +1,7 @@
 {
   "started_at": "2026-08-30T13:51:04.435264+00:00",
   "engine_version": "mex-fwd-2.3.0",
-  "updated_at": "2026-12-17T16:08:05.240354+00:00",
+  "updated_at": "2026-12-17T20:00:36.765222+00:00",
   "sent_ids": [
     "SIGNAL:ETHUSDT:20260903T1200-L",
     "ENTRY:ETHUSDT:20260903T1200-L",
@@ -140,42 +140,42 @@
   "schema": 2,
   "symbols": {
     "ETHUSDT": {
-      "last_bar": "2026-12-17T12:00:00+00:00",
+      "last_bar": "2026-12-17T16:00:00+00:00",
       "position": null,
       "pending": null
     },
     "DOGEUSDT": {
-      "last_bar": "2026-12-17T12:00:00+00:00",
+      "last_bar": "2026-12-17T16:00:00+00:00",
       "position": null,
       "pending": null
     },
     "XRPUSDT": {
-      "last_bar": "2026-12-17T12:00:00+00:00",
+      "last_bar": "2026-12-17T16:00:00+00:00",
       "position": null,
       "pending": null
     },
     "SOLUSDT": {
-      "last_bar": "2026-12-17T12:00:00+00:00",
+      "last_bar": "2026-12-17T16:00:00+00:00",
       "position": null,
       "pending": null
     },
     "HYPEUSDT": {
-      "last_bar": "2026-12-17T12:00:00+00:00",
+      "last_bar": "2026-12-17T16:00:00+00:00",
       "position": null,
       "pending": null
     },
     "TAOUSDT": {
-      "last_bar": "2026-12-17T12:00:00+00:00",
+      "last_bar": "2026-12-17T16:00:00+00:00",
       "position": null,
       "pending": null
     },
     "MNTUSDT": {
-      "last_bar": "2026-12-17T12:00:00+00:00",
+      "last_bar": "2026-12-17T16:00:00+00:00",
       "position": null,
       "pending": null
     },
     "SUIUSDT": {
-      "last_bar": "2026-12-17T12:00:00+00:00",
+      "last_bar": "2026-12-17T16:00:00+00:00",
       "position": null,
       "pending": null
     },
@@ -190,7 +190,7 @@
       "pending": null
     },
     "ENAUSDT": {
-      "last_bar": "2026-12-17T12:00:00+00:00",
+      "last_bar": "2026-12-17T16:00:00+00:00",
       "position": {
         "side": 1,
         "signal_id": "20261217T0800-L",
@@ -205,7 +205,7 @@
         "lo_water": 0.1124,
         "mae_pct": -0.29273485318903614,
         "mfe_pct": 6.032112126319533,
-        "bars_held": 0,
+        "bars_held": 1,
         "max_trail": 0.11273713903929375,
         "notified": true,
         "ref_price": 0.11267,
@@ -243,7 +243,7 @@
       "pending": null
     },
     "XLMUSDT": {
-      "last_bar": "2026-12-17T12:00:00+00:00",
+      "last_bar": "2026-12-17T16:00:00+00:00",
       "position": null,
       "pending": null
     }
