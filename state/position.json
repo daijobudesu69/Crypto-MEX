@@ -1,7 +1,7 @@
 {
   "started_at": "2026-08-30T13:51:04.435264+00:00",
   "engine_version": "mex-fwd-2.3.0",
-  "updated_at": "2026-12-20T08:08:55.498685+00:00",
+  "updated_at": "2026-12-20T12:01:31.962632+00:00",
   "sent_ids": [
     "SIGNAL:ETHUSDT:20260903T1200-L",
     "ENTRY:ETHUSDT:20260903T1200-L",
@@ -144,14 +144,15 @@
     "ENTRY:TAOUSDT:20261219T0000-L",
     "SIGNAL:ENAUSDT:20261219T2000-L",
     "EXIT:TAOUSDT:20261219T0000-L",
-    "ENTRY:ENAUSDT:20261219T2000-L"
+    "ENTRY:ENAUSDT:20261219T2000-L",
+    "EXIT:ENAUSDT:20261219T2000-L"
   ],
   "outbox": [],
   "last_heartbeat_date": "2026-12-20",
   "schema": 2,
   "symbols": {
     "ETHUSDT": {
-      "last_bar": "2026-12-20T04:00:00+00:00",
+      "last_bar": "2026-12-20T08:00:00+00:00",
       "position": {
         "side": 1,
         "signal_id": "20261219T0000-L",
@@ -166,7 +167,7 @@
         "lo_water": 1547.7,
         "mae_pct": -1.7395211502663877,
         "mfe_pct": 2.021952628538415,
-        "bars_held": 6,
+        "bars_held": 7,
         "max_trail": 1526.886371942757,
         "notified": true,
         "ref_price": 1557.8,
@@ -194,37 +195,37 @@
       "pending": null
     },
     "DOGEUSDT": {
-      "last_bar": "2026-12-20T04:00:00+00:00",
+      "last_bar": "2026-12-20T08:00:00+00:00",
       "position": null,
       "pending": null
     },
     "XRPUSDT": {
-      "last_bar": "2026-12-20T04:00:00+00:00",
+      "last_bar": "2026-12-20T08:00:00+00:00",
       "position": null,
       "pending": null
     },
     "SOLUSDT": {
-      "last_bar": "2026-12-20T04:00:00+00:00",
+      "last_bar": "2026-12-20T08:00:00+00:00",
       "position": null,
       "pending": null
     },
     "HYPEUSDT": {
-      "last_bar": "2026-12-20T04:00:00+00:00",
+      "last_bar": "2026-12-20T08:00:00+00:00",
       "position": null,
       "pending": null
     },
     "TAOUSDT": {
-      "last_bar": "2026-12-20T04:00:00+00:00",
+      "last_bar": "2026-12-20T08:00:00+00:00",
       "position": null,
       "pending": null
     },
     "MNTUSDT": {
-      "last_bar": "2026-12-20T04:00:00+00:00",
+      "last_bar": "2026-12-20T08:00:00+00:00",
       "position": null,
       "pending": null
     },
     "SUIUSDT": {
-      "last_bar": "2026-12-20T04:00:00+00:00",
+      "last_bar": "2026-12-20T08:00:00+00:00",
       "position": null,
       "pending": null
     },
@@ -239,46 +240,8 @@
       "pending": null
     },
     "ENAUSDT": {
-      "last_bar": "2026-12-20T04:00:00+00:00",
-      "position": {
-        "side": 1,
-        "signal_id": "20261219T2000-L",
-        "signal_bar": "2026-12-19T20:00:00+00:00",
-        "entry_bar": "2026-12-20T00:00:00+00:00",
-        "entry_price": 0.13334,
-        "r_usdt": 0.0075280271768283415,
-        "callback_pct": 5.645738095716471,
-        "stop_initial": 0.12581197282317164,
-        "trail": 0.12646301723031123,
-        "hi_water": 0.13403,
-        "lo_water": 0.12798,
-        "mae_pct": -4.9047547622618755,
-        "mfe_pct": 0.5174741262937044,
-        "bars_held": 1,
-        "max_trail": 0.12646301723031123,
-        "notified": true,
-        "ref_price": 0.13324,
-        "atr_at_entry": 0.005018684784552228,
-        "sig_ctx": {
-          "open": 0.12753,
-          "high": 0.13898,
-          "low": 0.12678,
-          "close": 0.13324,
-          "volume": 87688021.0,
-          "atr14": 0.004939,
-          "rsi": 80.750462,
-          "rsi_roc": 7.535459,
-          "ema_fast": 0.117972,
-          "ema_slow": 0.109688,
-          "ema_spread_pct": 7.55224,
-          "vol_avg": 36653323.8,
-          "vol_ratio": 2.3924,
-          "prior_high": 0.13038,
-          "prior_rsi_peak": 76.471563,
-          "breakout_margin_pct": 6.5961,
-          "atr_pct_of_price": 3.7071
-        }
-      },
+      "last_bar": "2026-12-20T08:00:00+00:00",
+      "position": null,
       "pending": null
     },
     "LINKUSDT": {
@@ -292,7 +255,7 @@
       "pending": null
     },
     "XLMUSDT": {
-      "last_bar": "2026-12-20T04:00:00+00:00",
+      "last_bar": "2026-12-20T08:00:00+00:00",
       "position": null,
       "pending": null
     }
