@@ -2728,3 +2728,4 @@ run_at_utc,status,data_source,bars_available,last_bar_utc,bars_processed,events_
 2026-12-21T07:05:48.103829+00:00,ok,hyperliquid,1001,2026-12-21T00:00:00+00:00,0,0,True,HYPE:long,20261220T2000-L,-0.03,nothing_to_send,ok,mex-fwd-2.3.0,50741360178,d52c3c48,
 2026-12-21T08:06:29.221189+00:00,ok,hyperliquid,1001,2026-12-21T04:00:00+00:00,10,0,True,HYPE:long,20261220T2000-L,-0.179,nothing_to_send,ok,mex-fwd-2.3.0,50741360178,59677c23,
 2026-12-21T09:07:11.177393+00:00,ok,hyperliquid,1001,2026-12-21T04:00:00+00:00,0,0,True,HYPE:long,20261220T2000-L,-0.179,nothing_to_send,ok,mex-fwd-2.3.0,50741360178,fadc512e,
+2026-12-21T10:07:51.486209+00:00,ok,hyperliquid,1001,2026-12-21T04:00:00+00:00,0,0,True,HYPE:long,20261220T2000-L,-0.179,nothing_to_send,ok,mex-fwd-2.3.0,50741360178,ba2d9549,
