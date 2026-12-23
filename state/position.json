@@ -1,7 +1,7 @@
 {
   "started_at": "2026-08-30T13:51:04.435264+00:00",
   "engine_version": "mex-fwd-2.3.0",
-  "updated_at": "2026-12-23T04:00:38.412427+00:00",
+  "updated_at": "2026-12-23T08:04:16.466857+00:00",
   "sent_ids": [
     "SIGNAL:ETHUSDT:20260903T1200-L",
     "ENTRY:ETHUSDT:20260903T1200-L",
@@ -157,14 +157,17 @@
     "ENTRY:ETHUSDT:20261222T2000-L",
     "ENTRY:DOGEUSDT:20261222T2000-L",
     "ENTRY:SOLUSDT:20261222T2000-L",
-    "ENTRY:HYPEUSDT:20261222T2000-L"
+    "ENTRY:HYPEUSDT:20261222T2000-L",
+    "EXIT:DOGEUSDT:20261222T2000-L",
+    "EXIT:SOLUSDT:20261222T2000-L",
+    "EXIT:HYPEUSDT:20261222T2000-L"
   ],
   "outbox": [],
   "last_heartbeat_date": "2026-12-23",
   "schema": 2,
   "symbols": {
     "ETHUSDT": {
-      "last_bar": "2026-12-23T00:00:00+00:00",
+      "last_bar": "2026-12-23T04:00:00+00:00",
       "position": {
         "side": 1,
         "signal_id": "20261222T2000-L",
@@ -179,7 +182,7 @@
         "lo_water": 1502.5,
         "mae_pct": -2.832568065705232,
         "mfe_pct": 0.18754446097135613,
-        "bars_held": 0,
+        "bars_held": 1,
         "max_trail": 1488.3265477279472,
         "notified": true,
         "ref_price": 1546.2,
@@ -207,151 +210,37 @@
       "pending": null
     },
     "DOGEUSDT": {
-      "last_bar": "2026-12-23T00:00:00+00:00",
-      "position": {
-        "side": 1,
-        "signal_id": "20261222T2000-L",
-        "signal_bar": "2026-12-22T20:00:00+00:00",
-        "entry_bar": "2026-12-23T00:00:00+00:00",
-        "entry_price": 0.05127,
-        "r_usdt": 0.00203343517781707,
-        "callback_pct": 3.9661306374430856,
-        "stop_initial": 0.04923656482218293,
-        "trail": 0.04924424753173193,
-        "hi_water": 0.051278,
-        "lo_water": 0.049124,
-        "mae_pct": -4.18568363565438,
-        "mfe_pct": 0.015603666861707666,
-        "bars_held": 0,
-        "max_trail": 0.04924424753173193,
-        "notified": true,
-        "ref_price": 0.051234,
-        "atr_at_entry": 0.001355623451878047,
-        "sig_ctx": {
-          "open": 0.048396,
-          "high": 0.052579,
-          "low": 0.048269,
-          "close": 0.051234,
-          "volume": 143329278.0,
-          "atr14": 0.001294,
-          "rsi": 66.930464,
-          "rsi_roc": 17.040558,
-          "ema_fast": 0.04837,
-          "ema_slow": 0.04798,
-          "ema_spread_pct": 0.813471,
-          "vol_avg": 36144836.3,
-          "vol_ratio": 3.9654,
-          "prior_high": 0.051149,
-          "prior_rsi_peak": 70.872663,
-          "breakout_margin_pct": 2.7958,
-          "atr_pct_of_price": 2.5261
-        }
-      },
+      "last_bar": "2026-12-23T04:00:00+00:00",
+      "position": null,
       "pending": null
     },
     "XRPUSDT": {
-      "last_bar": "2026-12-23T00:00:00+00:00",
+      "last_bar": "2026-12-23T04:00:00+00:00",
       "position": null,
       "pending": null
     },
     "SOLUSDT": {
-      "last_bar": "2026-12-23T00:00:00+00:00",
-      "position": {
-        "side": 1,
-        "signal_id": "20261222T2000-L",
-        "signal_bar": "2026-12-22T20:00:00+00:00",
-        "entry_bar": "2026-12-23T00:00:00+00:00",
-        "entry_price": 60.401,
-        "r_usdt": 2.276193908654671,
-        "callback_pct": 3.7684705694519485,
-        "stop_initial": 58.124806091345334,
-        "trail": 58.220075305481565,
-        "hi_water": 60.5,
-        "lo_water": 58.056,
-        "mae_pct": -3.882386053211051,
-        "mfe_pct": 0.1639045711163689,
-        "bars_held": 0,
-        "max_trail": 58.220075305481565,
-        "notified": true,
-        "ref_price": 60.395,
-        "atr_at_entry": 1.5174626057697809,
-        "sig_ctx": {
-          "open": 57.938,
-          "high": 62.47,
-          "low": 57.857,
-          "close": 60.395,
-          "volume": 1420160.17,
-          "atr14": 1.44619,
-          "rsi": 62.204371,
-          "rsi_roc": 13.270409,
-          "ema_fast": 58.364843,
-          "ema_slow": 58.199904,
-          "ema_spread_pct": 0.283401,
-          "vol_avg": 346325.7795,
-          "vol_ratio": 4.1006,
-          "prior_high": 61.534,
-          "prior_rsi_peak": 66.959985,
-          "breakout_margin_pct": 1.5211,
-          "atr_pct_of_price": 2.3946
-        }
-      },
+      "last_bar": "2026-12-23T04:00:00+00:00",
+      "position": null,
       "pending": null
     },
     "HYPEUSDT": {
-      "last_bar": "2026-12-23T00:00:00+00:00",
-      "position": {
-        "side": 1,
-        "signal_id": "20261222T2000-L",
-        "signal_bar": "2026-12-22T20:00:00+00:00",
-        "entry_bar": "2026-12-23T00:00:00+00:00",
-        "entry_price": 68.497,
-        "r_usdt": 2.875431722890461,
-        "callback_pct": 4.197894393755145,
-        "stop_initial": 65.62156827710953,
-        "trail": 65.70587413004303,
-        "hi_water": 68.585,
-        "lo_water": 65.843,
-        "mae_pct": -3.874622246229753,
-        "mfe_pct": 0.12847277982976912,
-        "bars_held": 0,
-        "max_trail": 65.70587413004303,
-        "notified": true,
-        "ref_price": 68.484,
-        "atr_at_entry": 1.9169544819269742,
-        "sig_ctx": {
-          "open": 65.567,
-          "high": 69.796,
-          "low": 65.546,
-          "close": 68.484,
-          "volume": 3122466.63,
-          "atr14": 1.853489,
-          "rsi": 62.520323,
-          "rsi_roc": 14.143279,
-          "ema_fast": 65.844274,
-          "ema_slow": 64.82358,
-          "ema_spread_pct": 1.574573,
-          "vol_avg": 736600.0845,
-          "vol_ratio": 4.239,
-          "prior_high": 68.333,
-          "prior_rsi_peak": 62.142777,
-          "breakout_margin_pct": 2.141,
-          "atr_pct_of_price": 2.7065
-        }
-      },
+      "last_bar": "2026-12-23T04:00:00+00:00",
+      "position": null,
       "pending": null
     },
     "TAOUSDT": {
-      "last_bar": "2026-12-23T00:00:00+00:00",
+      "last_bar": "2026-12-23T04:00:00+00:00",
       "position": null,
       "pending": null
     },
     "MNTUSDT": {
-      "last_bar": "2026-12-23T00:00:00+00:00",
+      "last_bar": "2026-12-23T04:00:00+00:00",
       "position": null,
       "pending": null
     },
     "SUIUSDT": {
-      "last_bar": "2026-12-23T00:00:00+00:00",
+      "last_bar": "2026-12-23T04:00:00+00:00",
       "position": null,
       "pending": null
     },
@@ -366,7 +255,7 @@
       "pending": null
     },
     "ENAUSDT": {
-      "last_bar": "2026-12-23T00:00:00+00:00",
+      "last_bar": "2026-12-23T04:00:00+00:00",
       "position": null,
       "pending": null
     },
@@ -381,7 +270,7 @@
       "pending": null
     },
     "XLMUSDT": {
-      "last_bar": "2026-12-23T00:00:00+00:00",
+      "last_bar": "2026-12-23T04:00:00+00:00",
       "position": null,
       "pending": null
     }
