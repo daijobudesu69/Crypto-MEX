@@ -2817,3 +2817,5 @@ run_at_utc,status,data_source,bars_available,last_bar_utc,bars_processed,events_
 2026-12-24T21:03:34.535803+00:00,ok,hyperliquid,1001,2026-12-24T16:00:00+00:00,0,0,True,ETH:long|XRP:long,"20261224T1200-L,20261224T1200-L",-1.728,nothing_to_send,ok,mex-fwd-2.3.0,51663729034,ef5839b1,
 2026-12-24T22:04:11.982163+00:00,ok,hyperliquid,1001,2026-12-24T16:00:00+00:00,0,0,True,ETH:long|XRP:long,"20261224T1200-L,20261224T1200-L",-1.728,nothing_to_send,ok,mex-fwd-2.3.0,51663729034,287bf3b5,
 2026-12-24T23:04:49.923757+00:00,ok,hyperliquid,1001,2026-12-24T16:00:00+00:00,0,0,True,ETH:long|XRP:long,"20261224T1200-L,20261224T1200-L",-1.728,nothing_to_send,ok,mex-fwd-2.3.0,51663729034,ce17a851,
+2026-12-25T00:05:27.922584+00:00,ok,hyperliquid,1001,2026-12-24T20:00:00+00:00,10,2,False,,,,sent,ok,mex-fwd-2.3.0,51663729034,86bdd0a9,
+2026-12-25T00:05:43.273498+00:00,heartbeat,hyperliquid,,2026-12-24T20:00:00+00:00,,,False,,,,sent,ok,mex-fwd-2.3.0,51663729034,86bdd0a9,
