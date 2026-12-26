@@ -2864,3 +2864,4 @@ run_at_utc,status,data_source,bars_available,last_bar_utc,bars_processed,events_
 2026-12-26T18:07:21.460255+00:00,ok,hyperliquid,1001,2026-12-26T12:00:00+00:00,0,0,False,,,,nothing_to_send,ok,mex-fwd-2.3.0,51971365189,8d0bfc87,
 2026-12-26T19:08:08.204974+00:00,ok,hyperliquid,1001,2026-12-26T12:00:00+00:00,0,0,False,,,,nothing_to_send,ok,mex-fwd-2.3.0,51971365189,a2a38979,
 2026-12-26T20:08:56.401140+00:00,ok,hyperliquid,1001,2026-12-26T16:00:00+00:00,10,1,False,,,,sent,ok,mex-fwd-2.3.0,51971365189,ef174c01,
+2026-12-26T21:09:47.483466+00:00,ok,hyperliquid,1001,2026-12-26T16:00:00+00:00,0,0,False,,,,nothing_to_send,ok,mex-fwd-2.3.0,51971365189,e2622da4,
