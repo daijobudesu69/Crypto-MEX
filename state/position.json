@@ -1,7 +1,7 @@
 {
   "started_at": "2026-08-30T13:51:04.435264+00:00",
   "engine_version": "mex-fwd-2.3.0",
-  "updated_at": "2026-12-27T20:06:21.564332+00:00",
+  "updated_at": "2026-12-28T00:08:43.762950+00:00",
   "sent_ids": [
     "SIGNAL:ETHUSDT:20260903T1200-L",
     "ENTRY:ETHUSDT:20260903T1200-L",
@@ -176,46 +176,46 @@
     "EXIT:TAOUSDT:20261226T1600-L"
   ],
   "outbox": [],
-  "last_heartbeat_date": "2026-12-27",
+  "last_heartbeat_date": "2026-12-28",
   "schema": 2,
   "symbols": {
     "ETHUSDT": {
-      "last_bar": "2026-12-27T16:00:00+00:00",
+      "last_bar": "2026-12-27T20:00:00+00:00",
       "position": null,
       "pending": null
     },
     "DOGEUSDT": {
-      "last_bar": "2026-12-27T16:00:00+00:00",
+      "last_bar": "2026-12-27T20:00:00+00:00",
       "position": null,
       "pending": null
     },
     "XRPUSDT": {
-      "last_bar": "2026-12-27T16:00:00+00:00",
+      "last_bar": "2026-12-27T20:00:00+00:00",
       "position": null,
       "pending": null
     },
     "SOLUSDT": {
-      "last_bar": "2026-12-27T16:00:00+00:00",
+      "last_bar": "2026-12-27T20:00:00+00:00",
       "position": null,
       "pending": null
     },
     "HYPEUSDT": {
-      "last_bar": "2026-12-27T16:00:00+00:00",
+      "last_bar": "2026-12-27T20:00:00+00:00",
       "position": null,
       "pending": null
     },
     "TAOUSDT": {
-      "last_bar": "2026-12-27T16:00:00+00:00",
+      "last_bar": "2026-12-27T20:00:00+00:00",
       "position": null,
       "pending": null
     },
     "MNTUSDT": {
-      "last_bar": "2026-12-27T16:00:00+00:00",
+      "last_bar": "2026-12-27T20:00:00+00:00",
       "position": null,
       "pending": null
     },
     "SUIUSDT": {
-      "last_bar": "2026-12-27T16:00:00+00:00",
+      "last_bar": "2026-12-27T20:00:00+00:00",
       "position": null,
       "pending": null
     },
@@ -230,7 +230,7 @@
       "pending": null
     },
     "ENAUSDT": {
-      "last_bar": "2026-12-27T16:00:00+00:00",
+      "last_bar": "2026-12-27T20:00:00+00:00",
       "position": null,
       "pending": null
     },
@@ -245,7 +245,7 @@
       "pending": null
     },
     "XLMUSDT": {
-      "last_bar": "2026-12-27T16:00:00+00:00",
+      "last_bar": "2026-12-27T20:00:00+00:00",
       "position": null,
       "pending": null
     }
